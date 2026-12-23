@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" aria-label="Semantic Aggregation Network Data Flow (Models C and D)">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#34d399" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#fbbf24" />
+    </marker>
+  </defs>
+
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; }
+    .hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #e6edf3; letter-spacing: 0.3px; }
+    .sub-hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #7d8590; }
+
+    .node { fill: #161b22; stroke-width: 1.6; }
+    .node-blue { stroke: #38bdf8; }
+    .node-green { stroke: #34d399; }
+    .node-amber { stroke: #fbbf24; }
+
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #f0f6fc; text-anchor: middle; }
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; fill: #8b949e; text-anchor: middle; }
+    .val-green { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #34d399; text-anchor: middle; }
+    .val-amber { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #fbbf24; text-anchor: middle; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; fill: #fbbf24; text-anchor: middle; }
+
+    .wire { fill: none; stroke-width: 1.8; stroke-dasharray: 5 5; animation: flow 1.5s linear infinite; }
+    .wire-blue { stroke: #38bdf8; }
+    .wire-green { stroke: #34d399; }
+    .wire-amber { stroke: #fbbf24; }
+
+    /* Sequential opacity wave highlighting data flow (6s loop) */
+    .s1 { animation: step1 6s ease-in-out infinite; }
+    .e1 { animation: edge1 6s ease-in-out infinite; }
+    .s2 { animation: step2 6s ease-in-out infinite; }
+    .e2 { animation: edge2 6s ease-in-out infinite; }
+    .s3 { animation: step3 6s ease-in-out infinite; }
+    .e3 { animation: edge3 6s ease-in-out infinite; }
+    .s4 { animation: step4 6s ease-in-out infinite; }
+    .e4 { animation: edge4 6s ease-in-out infinite; }
+    .s5 { animation: step5 6s ease-in-out infinite; }
+
+    @keyframes flow {
+      to { stroke-dashoffset: -20; }
+    }
+
+    @keyframes step1 {
+      0%, 16% { opacity: 1; }
+      26%, 92% { opacity: 0.32; }
+      100% { opacity: 1; }
+    }
+    @keyframes edge1 {
+      0%, 6% { opacity: 0.2; }
+      14%, 24% { opacity: 1; }
+      34%, 100% { opacity: 0.2; }
+    }
+    @keyframes step2 {
+      0%, 14% { opacity: 0.32; }
+      22%, 36% { opacity: 1; }
+      46%, 100% { opacity: 0.32; }
+    }
+    @keyframes edge2 {
+      0%, 26% { opacity: 0.2; }
+      34%, 44% { opacity: 1; }
+      54%, 100% { opacity: 0.2; }
+    }
+    @keyframes step3 {
+      0%, 34% { opacity: 0.32; }
+      42%, 56% { opacity: 1; }
+      66%, 100% { opacity: 0.32; }
+    }
+    @keyframes edge3 {
+      0%, 46% { opacity: 0.2; }
+      54%, 64% { opacity: 1; }
+      74%, 100% { opacity: 0.2; }
+    }
+    @keyframes step4 {
+      0%, 54% { opacity: 0.32; }
+      62%, 76% { opacity: 1; }
+      86%, 100% { opacity: 0.32; }
+    }
+    @keyframes edge4 {
+      0%, 66% { opacity: 0.2; }
+      74%, 84% { opacity: 1; }
+      94%, 100% { opacity: 0.2; }
+    }
+    @keyframes step5 {
+      0%, 74% { opacity: 0.32; }
+      82%, 96% { opacity: 1; }
+      100% { opacity: 0.32; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="958" height="308" rx="12" class="bg" />
+
+  
+  <text x="26" y="34" class="hdr">Semantic Aggregation Network</text>
+  <text x="26" y="51" class="sub-hdr">AIID (1,496 incidents)  ·  Model C vs Model D</text>
+
+  
+  <g class="s1">
+    <rect x="26" y="88" width="148" height="62" rx="10" class="node node-blue" />
+    <text x="100" y="115" class="lbl">Reports</text>
+    <text x="100" y="133" class="meta">≤ 32 / incident</text>
+
+    <rect x="26" y="170" width="148" height="62" rx="10" class="node node-blue" />
+    <text x="100" y="197" class="lbl">Metadata</text>
+    <text x="100" y="215" class="meta">Title · Desc · Entities</text>
+  </g>
+
+  
+  <g class="e1">
+    <path d="M 174 119 L 214 119" class="wire wire-blue" marker-end="url(#arr-blue)" />
+    <path d="M 174 201 L 214 201" class="wire wire-blue" marker-end="url(#arr-blue)" />
+  </g>
+
+  
+  <g class="s2">
+    <rect x="218" y="88" width="132" height="144" rx="10" class="node node-blue" />
+    <text x="284" y="148" class="lbl">BGE-base</text>
+    <text x="284" y="167" class="meta">bge-base-en-v1.5</text>
+    <text x="284" y="185" class="meta">768-d · Frozen</text>
+  </g>
+
+  
+  <g class="e2">
+    <path d="M 350 119 L 390 119" class="wire wire-blue" marker-end="url(#arr-blue)" />
+    <path d="M 350 201 L 390 201" class="wire wire-blue" marker-end="url(#arr-blue)" />
+  </g>
+
+  
+  <g class="s3">
+    <rect x="394" y="88" width="144" height="62" rx="10" class="node node-blue" />
+    <text x="466" y="115" class="lbl">Attention Pool</text>
+    <text x="466" y="133" class="meta">Masked MIL (r)</text>
+
+    <rect x="394" y="170" width="144" height="62" rx="10" class="node node-blue" />
+    <text x="466" y="197" class="lbl">Feature Fusion</text>
+    <text x="466" y="215" class="meta">r + Deep Sets</text>
+
+    <path d="M 466 150 L 466 167" class="wire wire-blue" marker-end="url(#arr-blue)" />
+  </g>
+
+  
+  <g class="e3">
+    <path d="M 538 190 L 558 190 L 558 119 L 578 119" class="wire wire-green" marker-end="url(#arr-green)" />
+    <path d="M 538 206 L 578 206" class="wire wire-amber" marker-end="url(#arr-amber)" />
+    
+    <path d="M 284 232 L 284 268 L 660 268 L 660 236" class="wire wire-amber" marker-end="url(#arr-amber)" />
+    <text x="472" y="261" class="tag">InfoNCE align (Desc)</text>
+  </g>
+
+  
+  <g class="s4">
+    <rect x="582" y="88" width="156" height="62" rx="10" class="node node-green" />
+    <text x="660" y="115" class="lbl">Model C · CE</text>
+    <text x="660" y="133" class="val-green">81.3% · 0.674 F1</text>
+
+    <rect x="582" y="170" width="156" height="62" rx="10" class="node node-amber" />
+    <text x="660" y="197" class="lbl">Model D · 2-Stage</text>
+    <text x="660" y="215" class="val-amber">80.3% · 0.638 F1</text>
+  </g>
+
+  
+  <g class="e4">
+    <path d="M 738 119 L 760 119 L 760 148 L 780 148" class="wire wire-green" marker-end="url(#arr-green)" />
+    <path d="M 738 201 L 760 201 L 760 172 L 780 172" class="wire wire-amber" marker-end="url(#arr-amber)" />
+  </g>
+
+  
+  <g class="s5">
+    <rect x="784" y="116" width="150" height="88" rx="10" class="node node-blue" />
+    <text x="859" y="154" class="lbl">7 Risk Domains</text>
+    <text x="859" y="174" class="meta">MIT AI Taxonomy</text>
+  </g>
+</svg>
